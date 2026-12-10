@@ -12,8 +12,8 @@ Junior Data Engineer · BSc (Hons) Computer Systems Engineering (IT), ISMT Colle
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/abhiralpokhare1/)
 
 I build end-to-end data engineering systems that look like the ones real data
-teams run, not like tutorial code. Four production-style projects on this
-profile, all shipped solo.
+teams run, not like tutorial code. Five projects on this profile, all
+shipped solo.
 
 ## Featured projects
 
@@ -23,6 +23,14 @@ profile, all shipped solo.
 | **[Open Source Trends Intelligence Platform (ghtrends)](https://github.com/abiralpokhrel-learns/ghtrends)** · [Live demo](https://ghtrends.streamlit.app) | Serverless AWS platform that ingests every public GitHub event hourly, models trends with dbt on a Glue + Athena lakehouse, and runs semantic search over the top 500 trending repos. 100% Terraform-provisioned. Total operating cost: under $2/month. | AWS Lambda · S3 · Athena · Glue · dbt · Terraform · Streamlit |
 | **[Ledger-Sentinel](https://github.com/abiralpokhrel-learns/ledger-sentinel)** | Invoice-checking pipeline that auto-reconciles 80.3% of invoices and flags duplicates and errors, backed by 43 tests. | Python · SQL |
 | **[Query Engine (qe)](https://github.com/abiralpokhrel-learns/query-engine)** | Columnar SQL query engine built from scratch. Reads Parquet with column pruning and predicate pushdown, runs a vectorized operator pipeline, and proves every result against DuckDB across 208 tests. Optional CUDA path for global aggregates, measured honestly on an RTX 3050: roughly tied with CPU. Wins 5 of 8 benchmarks at 4 scan threads (3 of 8 single-threaded) on 1M rows, both shown. | C++20 · Parquet · CUDA · DuckDB |
+| **[simharness](https://github.com/abiralpokhrel-learns/simharness)** | Deterministic simulation harness for data pipelines. Virtual clock, simulated network and disk, fault injection, replay with trace hashes. Records real Kafka and Postgres traffic and replays it offline. 371 tests, zero runtime dependencies, MIT. Zero users so far, and the README says so. | Python |
+
+## Open source contributions
+
+- **[Apache DataFusion — datafusion-python, PR #1876](https://github.com/apache/datafusion-python/pull/1876)** (open, under review): fixed a broken example nobody noticed because CI never ran the examples: `csv-read-options.py` crashed on a missing `data.csv`, and 9 scripts printed nothing. The example now builds its own fixtures, the silent scripts print their results, and a new CI step runs all 18 top-level examples (18 pass locally, 2 skipped by design). Closes #1728.
+- **[Apache DataFusion, PR #28187](https://github.com/apache/datafusion/pull/28187)** (open, under review): converted 33 of 34 escaped regex error checks in aggregate.slt to plain text. Part of #27239.
+- **[Apache DataFusion, PR #28188](https://github.com/apache/datafusion/pull/28188)** (open, under review): converted 14 of 15 escaped regex error checks in unnest.slt to plain text. The last one is a partial match, so it stays as regex. Part of #27239.
+- Soda Core: 3 open PRs ([#2977](https://github.com/sodadata/soda-core/pull/2977), [#2978](https://github.com/sodadata/soda-core/pull/2978), [#2980](https://github.com/sodadata/soda-core/pull/2980)), awaiting review.
 
 ## Writing
 
@@ -44,7 +52,7 @@ profile, all shipped solo.
 
 **Currently learning more about:** Snowflake, BigQuery, Iceberg, OpenLineage, dbt snapshots for SCD Type 2.
 
-**Currently building:** `EXPLAIN ANALYZE` for the query engine. Contributing to Soda Core (3 open PRs).
+**Currently building:** `EXPLAIN ANALYZE` for the query engine. Contributing to Apache DataFusion (3 open PRs) and Soda Core (3 open PRs).
 
 ## What I'm looking for
 
