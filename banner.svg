@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Abiral Pokhrel. I take raw data at one end and hand back answers at the other.">
+  <rect width="900" height="190" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="188" rx="13" fill="none" stroke="#30363d"/>
+  <circle cx="34" cy="34" r="7" fill="#f85149"/>
+  <circle cx="58" cy="34" r="7" fill="#d29922"/>
+  <circle cx="82" cy="34" r="7" fill="#3fb950"/>
+  <text x="112" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#8b949e">abiral@butwal: ~/data</text>
+  <text x="34" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700" fill="#f0f6fc">Abiral Pokhrel</text>
+  <clipPath id="typeclip">
+    <rect x="34" y="112" height="34" width="0">
+      <animate attributeName="width" values="0;0;690;690;0" keyTimes="0;0.08;0.55;0.92;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
+  <text x="34" y="138" clip-path="url(#typeclip)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" fill="#3fb950">I take raw data at one end and hand back answers at the other.</text>
+  <rect x="34" y="118" width="11" height="24" fill="#3fb950">
+    <animate attributeName="x" values="34;34;724;724;34" keyTimes="0;0.08;0.55;0.92;1" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1;0;1" keyTimes="0;0.25;0.5;0.75;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="34" y="172" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#8b949e">Butwal, Nepal · Apache DataFusion contributor · open to remote data work</text>
+</svg>
