@@ -16,7 +16,7 @@ BSc Computer Systems Engineering at ISMT College Butwal, graduating June 2028. B
 | [#28290](https://github.com/apache/datafusion/pull/28290) | 17 of 21 error checks converted in functions.slt, 4 left alone on purpose | In review |
 | [#28308](https://github.com/apache/datafusion/pull/28308) | Code fix so the optimizer keeps a coalesce node that satisfies distribution requirements, with a regression test | In review |
 
-Also working on MariaDB [MDEV-28672](https://jira.mariadb.org/browse/MDEV-28672). The memlock slice is allocated to me and my full server build passes its first test. No PR yet, and I will link it here when there is one.
+Also working on MariaDB [MDEV-28672](https://jira.mariadb.org/browse/MDEV-28672). My memlock slice is open as [PR #6474](https://github.com/MariaDB/server/pull/6474), making the memlock startup option visible through locked_in_memory in SQL. Two more slices are built and tested locally while I wait for maintainer review.
 
 ### Things I built
 
