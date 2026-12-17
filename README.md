@@ -11,8 +11,8 @@ BSc Computer Systems Engineering at ISMT College Butwal, graduating June 2028. B
 
 | PR | What it did | Status |
 |---|---|---|
-| [#28188](https://github.com/apache/datafusion/pull/28188) | Plain text error checks in unnest.slt | Merged |
-| [#28187](https://github.com/apache/datafusion/pull/28187) | Plain text error checks in aggregate.slt | Merged |
+| [#28188](https://github.com/apache/datafusion/pull/28188) | Hardened DataFusion sqllogictest error assertions in unnest.slt, replacing fragile regex matching with exact error validation | Merged |
+| [#28187](https://github.com/apache/datafusion/pull/28187) | Modernised aggregate.slt error testing, 33 of 34 checks converted to exact matching for stricter regression coverage | Merged |
 | [#28290](https://github.com/apache/datafusion/pull/28290) | 17 of 21 error checks converted in functions.slt, 4 left alone on purpose | In review |
 | [#28308](https://github.com/apache/datafusion/pull/28308) | Code fix so the optimizer keeps a coalesce node that satisfies distribution requirements, with a regression test | In review |
 
