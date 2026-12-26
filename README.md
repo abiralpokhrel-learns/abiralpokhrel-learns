@@ -2,7 +2,7 @@
 
 Junior data engineer in Butwal, Nepal. Open to remote data engineering work.
 
-[Portfolio](https://abhiralpokharel.com.np) · [LinkedIn](https://www.linkedin.com/in/abiralpokhrel2005/) · [Dev.to](https://dev.to/abiralpokhrellearns) · [Email](mailto:abhiral1119@gmail.com)
+[Portfolio](https://abhiralpokharel.com.np) · [LinkedIn](https://www.linkedin.com/in/abiralpokhrel2005/) · [Dev.to](https://dev.to/abiralpokhrellearns) · [Email](mailto:abiralpokhrel31@gmail.com)
 
 <img src="./assets/stats.svg" alt="2 DataFusion PRs merged, 208 query engine tests, 371 simharness tests" width="100%">
 
@@ -27,11 +27,11 @@ Junior data engineer in Butwal, Nepal. Open to remote data engineering work.
 
 <img src="./assets/selected-work.svg" alt="selected work" height="44">
 
-• [query-engine](https://github.com/abiralpokhrel-learns/query-engine) · Columnar SQL engine in C++20 with a CUDA path. 208 tests checked against DuckDB. Wins 5 of 8 at 4 scan threads, loses honestly elsewhere.
+• [query-engine](https://github.com/abiralpokhrel-learns/query-engine) · Columnar SQL engine in C++20 with a CUDA path. 208 tests checked against DuckDB. Wins 3 of 8 single-threaded and 5 of 8 at 4 scan threads in the 1M-row benchmark, loses honestly elsewhere.
 • [simharness](https://github.com/abiralpokhrel-learns/simharness) · Replay a bad pipeline day exactly. Virtual clock, fault injection, trace hashes. 371 tests, zero runtime dependencies, zero users so far.
 • [ecommerce-data-platform](https://github.com/abiralpokhrel-learns/ecommerce-data-platform) · About 100k orders through Kafka, Spark, Airflow and dbt into a star schema. One command to run it.
 • [ghtrends](https://github.com/abiralpokhrel-learns/ghtrends) · Every public GitHub event, ingested hourly to a lakehouse, modelled with dbt. Runs for under $2 a month.
-• [ledger-sentinel](https://github.com/abiralpokhrel-learns/ledger-sentinel) · Invoice checks that reconcile 80.3 percent on their own and flag the rest.
+• [ledger-sentinel](https://github.com/abiralpokhrel-learns/ledger-sentinel) · Payment reconciliation for Razorpay orders and settlements, with an audit trail. Reconciles 80.3 percent on its own in the demo and flags the rest.
 • [bucker-agent](https://github.com/abiralpokhrel-learns/bucker-agent) · AI coding workspace with a separate task execution platform you can verify. Now building.
 
 Hiring for remote data work? My inbox is open.
