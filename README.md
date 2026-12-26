@@ -15,6 +15,14 @@ Junior data engineer in Butwal, Nepal. Open to remote data engineering work.
 • **MariaDB.** [PR #6474](https://github.com/MariaDB/server/pull/6474) makes the memlock startup option visible through locked_in_memory in SQL. Open, changes requested.
 • **pgRouting.** [PR #3229](https://github.com/pgRouting/pgrouting/pull/3229) enables one clang tidy allocation check and fixes the only hit with a unique_ptr. Open.
 
+• **datafusion variant.** [#237](https://github.com/datafusion-contrib/datafusion-variant/pull/237) lets a shredding layout span several lines of SQL by escaping literal control characters inside JSON strings. Open.
+• **datafusion variant.** [#236](https://github.com/datafusion-contrib/datafusion-variant/pull/236) makes to_json work on shredded Variant columns. Fix pushed after review, waiting recheck.
+• **GlueSQL.** [#2126](https://github.com/gluesql/gluesql/pull/2126) adds foreign keys to existing tables and revalidates live schemas inside the storage call after review. Open.
+• **Apache Ballista.** [#3150](https://github.com/apache/datafusion-ballista/pull/3150) keeps Float16 literals from widening to Float32. Rebased and open.
+• **Apache sqlparser.** [#3181](https://github.com/apache/datafusion-sqlparser-rs/pull/3181) supports MATERIALIZED and NOT MATERIALIZED CTEs in the generic dialect. Open.
+
+19 pull requests open in other projects. 2 merged, both in Apache DataFusion. The open ones are not wins yet.
+
 <img src="./assets/skills.svg" alt="Skills grouped by area" width="100%">
 
 <img src="./assets/selected-work.svg" alt="selected work" height="44">
